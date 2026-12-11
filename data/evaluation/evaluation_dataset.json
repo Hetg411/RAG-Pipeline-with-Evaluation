@@ -1,0 +1,77 @@
+[
+  {
+    "question": "When was Northstar Learning founded, and what is its mission?",
+    "relevant_document_ids": ["company_overview"],
+    "ground_truth": "Northstar Learning was founded in 2021. Its mission is to make practical technology education accessible to people who are beginning their careers."
+  },
+  {
+    "question": "Where is Northstar Learning based, and which subjects does its platform cover?",
+    "relevant_document_ids": ["company_overview"],
+    "ground_truth": "The company is headquartered in Pune, India. Its main subject areas are software development, data analytics, cloud computing, and artificial intelligence."
+  },
+  {
+    "question": "What subscription plans does Northstar Learning offer, and what is included in the Team plan?",
+    "relevant_document_ids": ["company_overview"],
+    "ground_truth": "Northstar Learning offers Starter, Professional, and Team plans. The Team plan provides shared learning dashboards and course assignments for organizations."
+  },
+  {
+    "question": "When is learner support available, and how can learners contact the team?",
+    "relevant_document_ids": ["company_overview"],
+    "ground_truth": "Support is available Monday through Friday, from 9:00 AM to 6:00 PM Indian Standard Time. Learners can contact support through the help centre inside their account."
+  },
+  {
+    "question": "How much do the Starter and Professional plans cost per month?",
+    "relevant_document_ids": [],
+    "ground_truth": "The subscription plan prices are not available in the provided documents."
+  },
+  {
+    "question": "What do most self-paced courses include, and when can learners study them?",
+    "relevant_document_ids": ["learning_and_certificates"],
+    "ground_truth": "Most self-paced courses include short video lessons, reading material, quizzes, and a practical project. Learners can study at their own pace while their subscription is active."
+  },
+  {
+    "question": "What score is normally needed to pass a quiz, and how are projects graded?",
+    "relevant_document_ids": ["learning_and_certificates"],
+    "ground_truth": "The passing score for a quiz is 70 percent unless the course page states a different requirement. Projects are evaluated using the rubric published with the project instructions."
+  },
+  {
+    "question": "What must a learner complete to receive a certificate, and when is it usually available?",
+    "relevant_document_ids": ["learning_and_certificates"],
+    "ground_truth": "A learner must complete all required lessons, pass the required assessments, and submit any mandatory project. The certificate is usually available in the learner dashboard within 24 hours after all completion requirements are recorded."
+  },
+  {
+    "question": "What information appears on a course certificate, and what does it not represent?",
+    "relevant_document_ids": ["learning_and_certificates"],
+    "ground_truth": "A certificate includes the learner's name, course title, completion date, and a unique certificate ID. It confirms course completion; it is not a university degree or a government-issued professional licence."
+  },
+  {
+    "question": "How many weeks does a typical self-paced course take to finish?",
+    "relevant_document_ids": [],
+    "ground_truth": "The typical duration of a self-paced course is not available in the provided documents."
+  },
+  {
+    "question": "I forgot my password. How do I reset it, and what should I do if I need to change my account email?",
+    "relevant_document_ids": ["account_and_refund_policy"],
+    "ground_truth": "Use the “Forgot password” link on the sign-in page; a reset link is sent to the registered email address. To change the account email, contact support from the email address currently registered to the account. Support may request additional information to verify account ownership."
+  },
+  {
+    "question": "If I turn off subscription renewal, when does my access end?",
+    "relevant_document_ids": ["account_and_refund_policy"],
+    "ground_truth": "Turning off renewal in Account Settings stops the next renewal. Access generally continues until the end of the already-paid billing period."
+  },
+  {
+    "question": "What are the requirements and steps for requesting a refund on an initial purchase?",
+    "relevant_document_ids": ["account_and_refund_policy"],
+    "ground_truth": "A learner may request a refund within seven calendar days of the initial purchase if they have completed less than 20 percent of the purchased course content. The request must be submitted through the help centre and include the order ID."
+  },
+  {
+    "question": "How quickly does support aim to respond to account or billing requests, and is that guaranteed?",
+    "relevant_document_ids": ["account_and_refund_policy"],
+    "ground_truth": "The support team aims to respond within two business days. This is a target, not a guaranteed resolution time."
+  },
+  {
+    "question": "Can I restore an account after deleting it, and what steps should I follow?",
+    "relevant_document_ids": [],
+    "ground_truth": "The documents do not provide information about restoring a deleted account."
+  }
+]

@@ -1,0 +1,14 @@
+NORTHSTAR LEARNING — COMPANY OVERVIEW
+
+Northstar Learning is a fictional online education company founded in 2021. Its mission is to make practical technology education accessible to people who are beginning their careers.
+
+The company is headquartered in Pune, India. Its learning platform offers self-paced courses, instructor-led workshops, and guided projects. The main subject areas are software development, data analytics, cloud computing, and artificial intelligence.
+
+Northstar Learning has three subscription plans:
+- Starter: access to introductory courses and community discussion boards.
+- Professional: access to all courses, graded assignments, and monthly mentor sessions.
+- Team: shared learning dashboards and course assignments for organizations.
+
+The support team is available Monday through Friday, from 9:00 AM to 6:00 PM Indian Standard Time. Learners can contact support through the help centre inside their account.
+
+The company does not guarantee employment after course completion. It provides career resources such as resume workshops, mock interviews, and job-search guidance.

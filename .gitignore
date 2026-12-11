@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vector database
+chroma_db/
+vector_db/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated evaluation results
+data/evaluation/answer_evaluation_results.json
